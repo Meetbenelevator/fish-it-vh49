@@ -1,4 +1,4 @@
-#  
+#  secure Script for fish it is the best fish it Script, featuring custom skins and anti-ban. Safe and powerful for all your needs.
 
 
 
